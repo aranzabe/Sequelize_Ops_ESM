@@ -88,7 +88,7 @@ CREATE TABLE `users` (
 
 INSERT INTO `users` (`id`, `firstName`, `lastName`, `email`, `password`, `createdAt`, `updatedAt`) VALUES
 (1, 'Michael', 'Jordan', 'Catalina.BonillaSolorio74@gmail.com', '$2b$10$hY/6hco.Xltd.UNteoaj9uiAieNKTVx5w8uzmx3kqpgWsishDLEkK', '2025-01-13 22:25:20', '2025-01-13 22:25:20'),
-(2, 'Laura', 'Ávalos Valenzuela', 'Barbara10@yahoo.com', '$2b$10$nKGAZcgah7dnXXJw0ebyTeZslsftozY/TbY7ZnrbLuDLQEz1cUiIG', '2025-01-13 22:25:20', '2025-01-13 22:25:20'),
+(2, 'Laura', 'Condemor Valenzuela', 'Barbara10@yahoo.com', '$2b$10$nKGAZcgah7dnXXJw0ebyTeZslsftozY/TbY7ZnrbLuDLQEz1cUiIG', '2025-01-13 22:25:20', '2025-01-13 22:25:20'),
 (3, 'Daniela', 'Bañuelos Aponte', 'Elisa_RamosMena25@hotmail.com', '$2b$10$jxHzYCYLH2OkjPCxXkM0S.8NhNk/rbiLPJieiyxsZU.MmgybNnTvu', '2025-01-13 22:25:20', '2025-01-13 22:25:20'),
 (4, 'Daniel', 'Banda Cantú', 'Elena.BarajasLucio98@hotmail.com', '$2b$10$8WavuIr6sJWHifnk29Bib.G4zDDlZCLXhCNitCN2lkVbQKV72O3V6', '2025-01-13 22:25:20', '2025-01-13 22:25:20'),
 (5, 'Lucas', 'Grijander', 'lucas25@grijander.com', NULL, '2025-01-15 16:13:55', '2025-01-15 16:13:55'),

@@ -30,27 +30,27 @@ class CommentService {
 
 
     getCommentsPuntuacion = async(puntos) => {
-        // let resultado = [];
-        // //Opción A) 
-        // console.log(puntos)
-        // resultado = await Comment.findAll({ 
-        //     where: { puntuacion: { [Op.gte]: puntos } },
-        //     //Si queremos añaidr la informción del usuario que ha hecho cada comentario, descomentamos lo que sigue.
-        //     include: [
-        //         {
-        //             model: User,  //Relación con el modelo User
-        //             as: 'user',   //Alias definido en la asociación
-        //             attributes: ['firstName', 'lastName', 'email'], //Atributos específicos de User que quiero mostrar..
-        //         }
-        //     ],
-        //     attributes: ['comentario', 'puntuacion'],
-        //    });
+        let resultado = [];
+        //Opción A) 
+        console.log(puntos)
+        resultado = await Comment.findAll({ 
+            where: { puntuacion: { [Op.gte]: puntos } },
+            //Si queremos añaidr la informción del usuario que ha hecho cada comentario, descomentamos lo que sigue.
+            include: [
+                {
+                    model: User,  //Relación con el modelo User
+                    as: 'user',   //Alias definido en la asociación
+                    attributes: ['firstName', 'lastName', 'email'], //Atributos específicos de User que quiero mostrar..
+                }
+            ],
+            attributes: ['comentario', 'puntuacion'],
+           });
         //Opción b) Con raw queries.
-        const query = `SELECT * FROM comments WHERE puntuacion >= :punt`;
-        const resultado = await db.query(query, {
-            replacements: { punt : puntos }, //Parámetros para la consulta
-            type: db.QueryTypes.SELECT, //Indica que queremos obtener resultados
-        });
+        // const query = `SELECT * FROM comments WHERE puntuacion >= :punt`;
+        // const resultado = await db.query(query, {
+        //     replacements: { punt : puntos }, //Parámetros para la consulta
+        //     type: db.QueryTypes.SELECT, //Indica que queremos obtener resultados
+        // });
         return resultado;
     }
 
